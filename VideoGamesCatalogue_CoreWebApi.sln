@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoGamesCatalogue_CoreWebApi", "VideoGamesCatalogue_CoreWebApi\VideoGamesCatalogue_CoreWebApi.csproj", "{96D02541-1C28-44F2-B0A6-E890CF66B9D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoGamesCatalogue.Tests", "VideoGamesCatalogue.Tests\VideoGamesCatalogue.Tests.csproj", "{268E1C0A-BE4E-48C1-BDFA-1DF08DE9EC77}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{96D02541-1C28-44F2-B0A6-E890CF66B9D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96D02541-1C28-44F2-B0A6-E890CF66B9D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96D02541-1C28-44F2-B0A6-E890CF66B9D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96D02541-1C28-44F2-B0A6-E890CF66B9D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{268E1C0A-BE4E-48C1-BDFA-1DF08DE9EC77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{268E1C0A-BE4E-48C1-BDFA-1DF08DE9EC77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{268E1C0A-BE4E-48C1-BDFA-1DF08DE9EC77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{268E1C0A-BE4E-48C1-BDFA-1DF08DE9EC77}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74FCB29A-66DA-4178-B6AD-93B7186BB600}
+	EndGlobalSection
+EndGlobal

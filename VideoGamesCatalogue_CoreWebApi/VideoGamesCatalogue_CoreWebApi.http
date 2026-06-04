@@ -1,0 +1,7 @@
+@VideoGamesCatalogue_CoreWebApi_HostAddress = http://localhost:5236
+
+//GET {{VideoGamesCatalogue_CoreWebApi_HostAddress}}/weatherforecast/
+GET {{VideoGamesCatalogue_CoreWebApi_HostAddress}}/api/game/GetGames/
+Accept: application/json
+
+###
